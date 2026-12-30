@@ -7,13 +7,19 @@
 <meta name="claude:search" content="Personal website and portfolio of Dallas Jones. White page with thin black lines and small sans-serif type, a text menu on the left, a homepage with a small photo captioned by a short bio, a work experience page where each company and project opens, and a Wikipedia-style list of creative projects.">
 <meta name="description" content="Dallas Jones is a digital producer, writer, stylist and puzzle maker in Brooklyn, NY.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&display=swap">
 <style>
-:root{--ink:#111;--soft:#666;--line:#ccc;--hair:#e2e2e2;--pad:40px;--side:332px;--top:60px}
+/* TYPE SYSTEM: one font, two weights, three sizes
+   Heading  --lg  600  black   company names, Skills, Education, Music, Writing
+   Lead     --lg  400  black   work intro, job titles, bio
+   Body     --md  400  black, or gray for supporting detail
+   Small    --sm  400  tags and contact links */
+:root{--lg:clamp(19px,1.45vw,21px);--md:16px;--sm:14px;--ink:#111;--soft:#666;--line:#ccc;--hair:#e2e2e2;--pad:40px;--side:332px;--top:60px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "Instrument Sans",Helvetica,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:var(--md)/1.5 "Instrument Sans",Helvetica,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,h4,p,ul,figure{margin:0}
-h1,h2,h3,h4{font-size:16px;font-weight:400}
+h1,h2,h3,h4{font-size:var(--md);font-weight:400}
+h2{font-size:var(--lg);font-weight:600;line-height:1.35}
 a{color:inherit;text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
@@ -38,7 +44,7 @@ main>section:focus{outline:0}
 .side nav,.reach{display:grid;justify-items:start}
 .side nav a{padding:4px 0;color:var(--soft)}
 .side nav a[aria-current]{color:var(--ink)}
-.reach a{font-size:14px;padding:3px 0}
+.reach a{font-size:var(--sm);padding:3px 0}
 @media(max-width:860px){
  .top{height:52px;position:static}
  .side{position:sticky;top:0;width:auto;padding:4px 20px;background:#fff}
@@ -65,16 +71,16 @@ main>section:focus{outline:0}
 <!-- ABOUT ME (homepage) -->
 <style>
 .home{min-height:calc(100vh - var(--top));display:grid;align-content:center;justify-content:center;padding:28px var(--side) 40px 0}
-.home figure{width:min(416px,calc((100vh - 220px)*.6665));min-width:240px}
+.home figure{width:min(416px,calc((100vh - 256px)*.6665));min-width:240px}
 .home img{display:block;width:100%;height:auto}
-.home figcaption{margin-top:16px;text-wrap:pretty}
+.home figcaption{font-size:var(--lg);line-height:1.4;margin-top:18px;text-wrap:pretty}
 .home .reach{display:none}
 @media(max-width:1300px){.home{padding-right:var(--pad)}}
 @media(max-width:860px){
  .home{min-height:0;display:block;padding:20px 20px 56px}
  .home figure{width:100%;max-width:480px}
  .home .reach{display:grid;margin-top:20px}
- .home .reach a{font-size:16px;padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+ .home .reach a{padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 }
 </style>
 <section id="p-about" tabindex="-1" aria-label="About me">
@@ -93,7 +99,7 @@ main>section:focus{outline:0}
 
 <!-- WORK EXPERIENCE -->
 <style>
-.quote{font-size:clamp(18px,1.5vw,21px);line-height:1.5;max-width:33em;margin-bottom:52px;text-wrap:pretty}
+.quote{font-size:var(--lg);line-height:1.5;max-width:33em;margin-bottom:52px;text-wrap:pretty}
 .nb{white-space:nowrap}
 #jobs{border-top:1px solid var(--ink)}
 summary{list-style:none;cursor:pointer;display:grid;gap:0 24px;align-items:center}
@@ -102,8 +108,8 @@ summary::-webkit-details-marker{display:none}
 .row,summary{grid-template-columns:minmax(0,1.1fr) minmax(0,1.35fr) minmax(0,.95fr) 12px}
 .row{display:grid;gap:0 24px}
 .job>summary,.row{padding:15px 0}
-.job h2,.job>summary>span:not(.when),.row>span:not(.when){font-size:clamp(19px,1.45vw,21px);line-height:1.35}
-.job h2,.role h3{font-weight:600}
+.job>summary>span:not(.when),.row>span:not(.when){font-size:var(--lg);line-height:1.35}
+.role h3{font-weight:600}
 .edu{text-align:right}
 .more{margin-top:48px;border-top:1px solid var(--ink)}
 .when,.res{color:var(--soft)}
@@ -123,7 +129,7 @@ summary:hover .pm::before,summary:hover .pm::after{background:var(--ink)}
 .job ul{padding-left:1.1em;display:grid;gap:5px}
 .proj{border-top:1px solid var(--hair)}
 .proj>summary{padding:11px 0}
-.tag{color:var(--soft);font-size:14px;text-align:right}
+.tag{color:var(--soft);font-size:var(--sm);text-align:right}
 .proj ul{max-width:620px;padding-bottom:18px;color:var(--soft)}
 .skills{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.35fr) minmax(0,.95fr) 12px;gap:10px 24px;margin:0;padding:4px 0 26px}
 .skills dt{grid-column:1}
@@ -156,7 +162,7 @@ summary:hover .pm::before,summary:hover .pm::after{background:var(--ink)}
 
 <!-- CREATIVE PROJECTS: Wikipedia-style lists. Add a line by copying an <li>. -->
 <style>
-.wiki h2{font-weight:600;border-bottom:1px solid var(--ink);padding:4px 0 10px;margin:0 0 12px}
+.wiki h2{border-bottom:1px solid var(--ink);padding:4px 0 10px;margin:0 0 12px}
 .wiki ul+h2{margin-top:44px}
 .wiki ul{padding-left:1.1em;display:grid;gap:7px}
 .wiki a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
@@ -167,14 +173,14 @@ summary:hover .pm::before,summary:hover .pm::after{background:var(--ink)}
     <h1 class="sr">Creative Projects</h1>
     <h2>Music</h2>
     <ul>
-      <li>VIKING! – <i>Ghosts</i> (2007)</li>
-      <li>Prangin’ Mantis – <a href="https://open.spotify.com/album/0IgjbpK8ZJWvGx8vVvaONs"><i>Prangin’ Mantis</i></a> (2023)</li>
+      <li>VIKING! – Ghosts (2007)</li>
+      <li>Prangin’ Mantis – <a href="https://open.spotify.com/album/0IgjbpK8ZJWvGx8vVvaONs">Prangin’ Mantis</a> (2023)</li>
     </ul>
     <h2>Writing</h2>
     <ul>
       <li><a href="https://theliteraryunderground.org/pindeldyboz/djgirls.html">Girls, Girls, Girls</a> – Pindeldyboz Press (2010)</li>
       <li><a href="https://notdallasjones.github.io/">Garden of Forking Paths</a> (2015)</li>
-      <li><i>Shorts</i> (2019)</li>
+      <li>Shorts (2019)</li>
     </ul>
   </div>
 </section>
