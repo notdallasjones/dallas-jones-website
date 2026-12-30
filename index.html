@@ -102,7 +102,8 @@ summary::-webkit-details-marker{display:none}
 .row,summary{grid-template-columns:minmax(0,1.1fr) minmax(0,1.35fr) minmax(0,.95fr) 12px}
 .row{display:grid;gap:0 24px}
 .job>summary,.row{padding:15px 0}
-.job h2{font-weight:600}
+.job h2,.job>summary>span:not(.when),.row>span:not(.when){font-size:clamp(19px,1.45vw,21px);line-height:1.35}
+.job h2,.role h3{font-weight:600}
 .edu{text-align:right}
 .more{margin-top:48px;border-top:1px solid var(--ink)}
 .when,.res{color:var(--soft)}
