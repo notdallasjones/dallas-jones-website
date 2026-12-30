@@ -11,7 +11,7 @@
 <style>
 /* TYPE SYSTEM: one font, two weights, three sizes
    Heading  --lg  600  black   company names, Skills, Education, Music, Writing
-   Lead     --lg  400  black   work intro, job titles, bio
+   Lead     --lg  400  black   work intro, job titles, bio, creative projects
    Body     --md  400  black, or gray for supporting detail
    Small    --sm  400  tags and contact links */
 :root{--lg:clamp(19px,1.45vw,21px);--md:16px;--sm:14px;--ink:#111;--soft:#666;--line:#ccc;--hair:#e2e2e2;--pad:40px;--side:332px;--top:60px}
@@ -164,7 +164,7 @@ summary:hover .pm::before,summary:hover .pm::after{background:var(--ink)}
 <style>
 .wiki h2{border-bottom:1px solid var(--ink);padding:4px 0 10px;margin:0 0 12px}
 .wiki ul+h2{margin-top:44px}
-.wiki ul{padding-left:1.1em;display:grid;gap:7px}
+.wiki ul{font-size:var(--lg);line-height:1.4;padding-left:1.1em;display:grid;gap:8px}
 .wiki a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .wiki a:hover{text-decoration-thickness:2px}
 </style>
