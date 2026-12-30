@@ -4,44 +4,51 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dallas Jones</title>
-<meta name="claude:search" content="Personal website and portfolio of Dallas Jones. Black, white and gray, with a small text menu on the left, a homepage with a large black and white photo and short bio, a work experience page where each company and project opens, and a Wikipedia-style list of creative projects.">
+<meta name="claude:search" content="Personal website and portfolio of Dallas Jones. White page with thin black lines and small sans-serif type, a text menu on the left, a homepage with a small photo captioned by a short bio, a work experience page where each company and project opens, and a Wikipedia-style list of creative projects.">
 <meta name="description" content="Dallas Jones is a writer, producer, stylist and labyrinth maker from Louisville, Kentucky.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,300;0,400;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
-:root{--wall:#ededed;--ink:#161616;--soft:#5c5c5c;--line:#bdbdbd;--hair:#d2d2d2;--side:292px}
+:root{--ink:#111;--soft:#666;--line:#ccc;--hair:#e2e2e2;--pad:40px;--side:332px;--top:60px}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--wall);color:var(--ink);color-scheme:light;font:17px/1.5 "Hanken Grotesk",Helvetica,Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,h4,p,ul{margin:0}
-h1,h2{font-weight:300;letter-spacing:-.03em;line-height:1.02}
-h3,h4{font-size:17px;font-weight:400}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 "Instrument Sans",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,h4,p,ul,figure{margin:0}
+h1,h2,h3,h4{font-size:16px;font-weight:400}
 a{color:inherit;text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 :focus-visible{outline:2px solid var(--ink);outline-offset:4px}
 [hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 main{margin-left:var(--side)}
 main>section:focus{outline:0}
-.page{padding:34px 40px 96px 0;max-width:1240px}
-@media(max-width:860px){main{margin:0}.page{padding:28px 20px 72px}}
+.page{padding:20px var(--pad) 96px 0;max-width:1240px}
+@media(max-width:1100px){:root{--side:250px;--pad:28px}}
+@media(max-width:860px){:root{--pad:20px}main{margin:0}.page{padding:28px 20px 72px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.side{position:fixed;inset:0 auto 0 0;width:var(--side);padding:34px 20px 34px 40px;display:flex;flex-direction:column;justify-content:space-between;z-index:2}
+.top{position:sticky;top:0;z-index:3;height:var(--top);background:#fff;padding:0 var(--pad)}
+.top div{height:100%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink)}
+.top a{font-weight:600}
+.top span{color:var(--soft)}
+.side{position:fixed;top:var(--top);bottom:0;left:0;width:var(--side);padding:16px 20px 32px var(--pad);display:flex;flex-direction:column;justify-content:space-between;z-index:2}
 .side nav,.reach{display:grid;justify-items:start}
 .side nav a{padding:4px 0;color:var(--soft)}
 .side nav a[aria-current]{color:var(--ink)}
 .reach a{font-size:14px;padding:3px 0}
 @media(max-width:860px){
- .side{position:sticky;inset:0 0 auto;width:auto;padding:4px 20px;background:var(--wall)}
+ .top{height:52px;position:static}
+ .side{position:sticky;top:0;width:auto;padding:4px 20px;background:#fff}
  .side nav{display:flex;justify-content:space-between;gap:12px}
  .side nav a{padding:11px 0;font-size:clamp(14px,4vw,16px);white-space:nowrap}
- .side .reach{display:none}
+ .side .reach,.top span{display:none}
 }
 </style>
-<header class="side">
+<div class="top"><div><a href="#about">Dallas Jones</a><span id="where" aria-hidden="true">About me</span></div></div>
+<div class="side">
   <nav aria-label="Main">
     <a href="#work">Work Experience</a>
     <a href="#creative">Creative Projects</a>
@@ -51,34 +58,32 @@ main>section:focus{outline:0}
     <a href="mailto:williamdallasjones@gmail.com">williamdallasjones@gmail.com</a>
     <a href="https://www.linkedin.com/in/dallas-jones-337b2633">LinkedIn</a>
   </div>
-</header>
+</div>
 
 <main>
 
 <!-- ABOUT ME (homepage) -->
 <style>
-.home{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:34px 0}
-.home h1{font-size:clamp(72px,8.6vw,150px);line-height:.94;margin-left:-.05em;position:relative;z-index:1}
-.home p{max-width:300px;text-wrap:pretty;position:relative;z-index:1}
-.home img{position:absolute;right:0;bottom:0;width:min(66.65vh,56%);height:auto;filter:grayscale(1);
- -webkit-mask:linear-gradient(to right,transparent,#000 20%) intersect,linear-gradient(to bottom,transparent,#000 7%);
- mask:linear-gradient(to right,transparent,#000 20%) intersect,linear-gradient(to bottom,transparent,#000 7%)}
+.home{min-height:calc(100vh - var(--top));display:grid;align-content:center;justify-content:center;padding:28px var(--side) 40px 0}
+.home figure{width:min(416px,calc((100vh - 220px)*.6665));min-width:240px}
+.home img{display:block;width:100%;height:auto}
+.home figcaption{margin-top:16px;text-wrap:pretty}
 .home .reach{display:none}
-@media(max-width:1180px) and (min-width:861px){.home p{max-width:210px}.home h1{font-size:72px}}
+@media(max-width:1300px){.home{padding-right:var(--pad)}}
 @media(max-width:860px){
- .home{min-height:0;gap:0;padding:20px 20px 56px;display:block}
- .home h1{font-size:clamp(76px,25vw,150px)}
- .home img{position:static;display:block;width:calc(100% + 40px);margin:-14px -20px 26px;-webkit-mask:linear-gradient(to bottom,transparent,#000 9%);mask:linear-gradient(to bottom,transparent,#000 9%)}
- .home p{max-width:21em;font-size:19px}
- .home .reach{display:grid;margin-top:26px}
+ .home{min-height:0;display:block;padding:20px 20px 56px}
+ .home figure{width:100%;max-width:480px}
+ .home .reach{display:grid;margin-top:20px}
  .home .reach a{font-size:16px;padding:9px 0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 }
 </style>
 <section id="p-about" tabindex="-1" aria-label="About me">
   <div class="home">
-    <h1>Dallas<br>Jones</h1>
-    <img src="dallas.jpg" width="1717" height="2576" alt="Dallas Jones leaping through the air, one arm raised and curly hair flying, in black clothes against a pale wall">
-    <p>Dallas Jones is a writer, producer, stylist and labyrinth maker from Louisville, Kentucky.</p>
+    <h1 class="sr">Dallas Jones</h1>
+    <figure>
+      <img src="dallas.jpg" width="1717" height="2576" alt="Dallas Jones leaping through the air, one arm raised and curly hair flying, in black clothes against a pale wall">
+      <figcaption>Dallas Jones is a writer, producer, stylist and labyrinth maker from Louisville, Kentucky.</figcaption>
+    </figure>
     <div class="reach">
       <a href="mailto:williamdallasjones@gmail.com">williamdallasjones@gmail.com</a>
       <a href="https://www.linkedin.com/in/dallas-jones-337b2633">LinkedIn</a>
@@ -88,39 +93,38 @@ main>section:focus{outline:0}
 
 <!-- WORK EXPERIENCE -->
 <style>
-.quote{font-size:clamp(28px,3.1vw,45px);line-height:1.14;letter-spacing:-.02em;max-width:21.5em;text-wrap:pretty}
-.quote+p{color:var(--soft);max-width:600px;margin:18px 0 60px}
+.quote{font-size:clamp(22px,1.9vw,27px);line-height:1.32;max-width:26em;text-wrap:pretty}
+.quote+p{color:var(--soft);max-width:560px;margin:14px 0 56px}
 .nb{white-space:nowrap}
-details{border-top:1px solid var(--hair)}
-.job{border-color:var(--line)}
-#jobs{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:grid;gap:0 24px}
+#jobs{border-top:1px solid var(--ink)}
+summary{list-style:none;cursor:pointer;display:grid;gap:0 24px;align-items:center}
 summary::-webkit-details-marker{display:none}
-.job>summary{grid-template-columns:minmax(0,1fr) auto 14px;align-items:center;padding:18px 0 20px}
-.job h2{font-size:clamp(38px,4.4vw,64px)}
-.meta{text-align:right}
-.meta span,.res,.when{color:var(--soft)}
-.meta span{display:block}
-.pm{width:13px;height:13px;position:relative;justify-self:end}
-.pm::before,.pm::after{content:"";position:absolute;inset:6px 0;background:var(--soft);transition:transform .2s}
+.job{border-bottom:1px solid var(--line)}
+.job>summary{grid-template-columns:repeat(3,minmax(0,1fr)) 12px;padding:14px 0}
+.job h2{font-weight:600}
+.when,.res{color:var(--soft)}
+.job>summary .when{text-align:right}
+.pm{width:11px;height:11px;position:relative;justify-self:end}
+.pm::before,.pm::after{content:"";position:absolute;inset:5px 0;background:var(--soft);transition:transform .2s}
 .pm::after{transform:rotate(90deg)}
 details[open]>summary .pm::after{transform:rotate(0)}
 summary:hover .pm::before,summary:hover .pm::after{background:var(--ink)}
 @supports (interpolate-size:allow-keywords){details{interpolate-size:allow-keywords}details::details-content{height:0;overflow:clip;transition:height .25s ease,content-visibility .25s allow-discrete}details[open]::details-content{height:auto}}
-.in{padding:4px 0 52px}
-.role{max-width:680px;margin-bottom:26px}
+.in{padding:8px 0 36px}
+.role{max-width:680px;margin-bottom:24px}
 .role div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px;margin-bottom:6px}
-.job ul{padding-left:1.1em;display:grid;gap:6px}
-.proj>summary{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 14px;align-items:center;padding:12px 0}
-.proj ul{max-width:620px;padding-bottom:20px}
-.proj:last-child{border-bottom:1px solid var(--hair)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin-top:72px}
+.job ul{padding-left:1.1em;display:grid;gap:5px}
+.proj{border-top:1px solid var(--hair)}
+.proj>summary{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) 12px;padding:10px 0}
+.proj ul{max-width:620px;padding-bottom:18px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 32px;margin-top:64px}
 .facts p{color:var(--soft)}
 @media(max-width:700px){
- .job>summary{grid-template-columns:minmax(0,1fr) 14px;padding:16px 0}
- .meta{grid-row:2;text-align:left;margin-top:6px}.job>summary .pm{grid-row:1;grid-column:2}
- .proj>summary{grid-template-columns:minmax(0,1fr) 14px}.proj .res{grid-row:2}.proj .pm{grid-row:1;grid-column:2}
- .quote+p{margin-bottom:40px}.facts{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:52px}
+ .job>summary{grid-template-columns:minmax(0,1fr) 12px}
+ .job>summary>*{grid-column:1}.job>summary .when{text-align:left}
+ summary .pm{grid-row:1;grid-column:2!important}
+ .proj>summary{grid-template-columns:minmax(0,1fr) 12px}.proj .res{grid-row:2}
+ .quote+p{margin-bottom:40px}.facts{grid-template-columns:minmax(0,1fr);gap:20px;margin-top:48px}
 }
 </style>
 <section id="p-work" tabindex="-1" aria-label="Work Experience" hidden>
@@ -141,19 +145,19 @@ summary:hover .pm::before,summary:hover .pm::after{background:var(--ink)}
 
 <!-- CREATIVE PROJECTS: Wikipedia-style lists. Add a line by copying an <li>. -->
 <style>
-.wiki h1{font-size:clamp(44px,5.6vw,80px);margin-left:-.04em}
-.wiki h2{font-size:17px;font-weight:400;letter-spacing:0;line-height:1.5;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:10px;margin:56px 0 16px}
-.wiki ul{padding-left:1em;display:grid;gap:8px;font-size:clamp(19px,1.6vw,22px)}
+.wiki h2{font-weight:600;border-bottom:1px solid var(--ink);padding:4px 0 10px;margin:0 0 12px}
+.wiki ul+h2{margin-top:44px}
+.wiki ul{padding-left:1.1em;display:grid;gap:7px}
 .wiki a{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
 .wiki a:hover{text-decoration-thickness:2px}
 </style>
 <section id="p-creative" tabindex="-1" aria-label="Creative Projects" hidden>
   <div class="page wiki">
-    <h1>Creative Projects</h1>
+    <h1 class="sr">Creative Projects</h1>
     <h2>Music</h2>
     <ul>
       <li>VIKING! – <i>Ghosts</i> (2011)</li>
-      <li>Prangin’ Mantis – <a href="https://open.spotify.com/album/0IgjbpK8ZJWvGx8vVvaONs"><i>s/t</i></a> (2022)</li>
+      <li>Prangin’ Mantis – <a href="https://open.spotify.com/album/0IgjbpK8ZJWvGx8vVvaONs"><i>s/t</i></a> (2023)</li>
     </ul>
     <h2>Writing</h2>
     <ul>
@@ -203,7 +207,7 @@ const JOBS=[
 ];
 const $=i=>document.getElementById(i);
 const li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
-$('jobs').innerHTML=JOBS.map(j=>`<details class="job" id="job-${j.id}"><summary><h2>${j.co}</h2><div class="meta">${j.title}<span>${j.when}</span></div><i class="pm"></i></summary><div class="in">${j.roles.map(r=>`<div class="role"><div><h3>${r[0]}, ${r[1]}</h3>${j.roles.length>1?`<span class="when">${r[2]}</span>`:''}</div>${li(r[3])}</div>`).join('')}${j.p.map(p=>`<details class="proj"><summary><h4>${p.t}</h4><span class="res">${p.n}</span><i class="pm"></i></summary>${li(p.b)}</details>`).join('')}</div></details>`).join('');
+$('jobs').innerHTML=JOBS.map(j=>`<details class="job" id="job-${j.id}"><summary><h2>${j.co}</h2><span>${j.title}</span><span class="when">${j.when}</span><i class="pm"></i></summary><div class="in">${j.roles.map(r=>`<div class="role"><div><h3>${r[0]}, ${r[1]}</h3>${j.roles.length>1?`<span class="when">${r[2]}</span>`:''}</div>${li(r[3])}</div>`).join('')}${j.p.map(p=>`<details class="proj"><summary><h4>${p.t}</h4><span class="res">${p.n}</span><i class="pm"></i></summary>${li(p.b)}</details>`).join('')}</div></details>`).join('');
 
 /* pages: #about (home), #work, #creative, and #work-wise opens one company */
 const NAMES={about:'About me',work:'Work Experience',creative:'Creative Projects'};
@@ -212,11 +216,12 @@ const show=()=>{
   const [h,sub]=location.hash.slice(1).split('-'),k=NAMES[h]?h:'about';
   for(const n in NAMES)$('p-'+n).hidden=n!==k;
   for(const a of document.querySelectorAll('.side nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  $('where').textContent=NAMES[k];
   document.title=k==='about'?'Dallas Jones':NAMES[k]+' | Dallas Jones';
   const j=sub&&$('job-'+sub);
   if(j)j.open=true;
   if(!first)$('p-'+k).focus({preventScroll:true});
-  scrollTo(0,j?j.getBoundingClientRect().top+scrollY-(innerWidth>860?20:56):0);
+  scrollTo(0,j?j.getBoundingClientRect().top+scrollY-(innerWidth>860?72:56):0);
   first=false;
 };
 addEventListener('hashchange',show);show();
