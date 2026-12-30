@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dallas Jones</title>
+<meta name="claude:search" content="Personal website and portfolio of Dallas Jones. A fixed blue menu on the left leads to an about page with a large photo and short bio, a resume-style work experience page with expandable projects, and a Wikipedia-style list of creative projects.">
+<meta name="description" content="Dallas Jones is a writer, producer, stylist and labyrinth maker from Louisville, Kentucky.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@400;500;600&family=Funnel+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+:root{--blue:#1d3bc4;--deep:#142a91;--pale:#ffdcc2;--tint:#fff4ec;--ink:#101010;--soft:#55565c;--line:#d9dae0;--side:248px;
+--display:"Funnel Display",Avenir,"Segoe UI",sans-serif;--text:"Funnel Sans",Avenir,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:17px/1.6 var(--text);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,64px);letter-spacing:-.025em}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--blue);text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+main{margin-left:var(--side)}
+main>section{min-height:100vh}
+main>section:focus{outline:0}
+[hidden]{display:none!important}
+.wrap{max-width:1040px;padding:64px clamp(20px,5vw,72px) 96px}
+@media(max-width:860px){main{margin:0}main>section{min-height:0}.wrap{padding-top:40px;padding-bottom:64px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.side{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--blue);color:#fff;padding:32px 28px;display:flex;flex-direction:column}
+.side a{color:#fff;text-decoration:none}
+.side .name{font:600 23px/1.1 var(--display);letter-spacing:-.01em}
+.side nav{display:grid;gap:4px;margin-top:56px}
+.side nav a{padding:10px 12px;margin-left:-12px;border-radius:4px;min-height:44px}
+.side nav a:hover{background:var(--deep)}
+.side nav a[aria-current]{background:var(--pale);color:var(--deep);font-weight:600}
+.side .reach{margin-top:auto;display:grid;gap:4px;font-size:15px}
+.side .reach a{padding:6px 0;overflow-wrap:anywhere}
+.side .reach a:hover{text-decoration:underline}
+.side :focus-visible{outline-color:#fff}
+@media(max-width:860px){
+ .side{position:sticky;top:0;width:auto;padding:14px 20px 10px;z-index:5;gap:6px}
+ .side nav{margin:0;display:flex;flex-wrap:wrap;gap:4px}
+ .side nav a{margin:0;padding:9px 10px;font-size:15px}
+ .side nav a:first-child{margin-left:-10px}
+ .side .reach{display:none}
+}
+@media(max-width:420px){.side nav{flex-wrap:nowrap;justify-content:space-between;gap:0}.side nav a{padding:10px 6px;font-size:clamp(12.5px,3.6vw,14px);white-space:nowrap}.side nav a[aria-current]{font-weight:400}.side nav a:first-child{margin-left:-6px}}
+</style>
+<header class="side">
+  <a class="name" href="#about">Dallas Jones</a>
+  <nav aria-label="Main">
+    <a href="#work">Work Experience</a>
+    <a href="#creative">Creative Projects</a>
+    <a href="#about">About me</a>
+  </nav>
+  <div class="reach">
+    <a href="mailto:williamdallasjones@gmail.com">williamdallasjones<wbr>@gmail.com</a>
+    <a href="https://www.linkedin.com/in/dallas-jones-337b2633">LinkedIn</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ABOUT ME (homepage) -->
+<style>
+.about{display:grid;grid-template-columns:minmax(0,1fr) auto;min-height:100vh}
+.about .photo{display:block;height:100vh;min-height:560px;width:auto;max-width:56vw;aspect-ratio:1717/2576;object-fit:cover;position:sticky;top:0}
+.about .words{align-self:end;padding:48px clamp(20px,4vw,56px) 56px}
+.about .words p{font:400 clamp(21px,2vw,26px)/1.4 var(--display);margin:22px 0 0;max-width:21em;text-wrap:pretty}
+.about .words .mob{display:none}
+@media(max-width:1100px){.about .words{padding-inline:22px}.about .words p{font-size:19px}}
+@media(max-width:860px){
+ .about{grid-template-columns:minmax(0,1fr)}
+ .about .photo{position:static;order:-1;width:100%;max-width:none;height:auto;min-height:0;aspect-ratio:5/6;object-position:50% 0}
+ .about .words{padding:32px 20px 56px}
+ .about .words .mob{display:block;font:17px/2 var(--text)}
+}
+</style>
+<section id="p-about" tabindex="-1" aria-label="About me">
+  <div class="about">
+    <div class="words">
+      <h1>Dallas Jones</h1>
+      <p>Dallas Jones is a writer, producer, stylist and labyrinth maker from Louisville, Kentucky.</p>
+      <p class="mob"><a href="mailto:williamdallasjones@gmail.com">williamdallasjones@gmail.com</a><br><a href="https://www.linkedin.com/in/dallas-jones-337b2633">LinkedIn</a></p>
+    </div>
+    <img class="photo" src="dallas.jpg" width="1717" height="2576" alt="Dallas Jones leaping through the air, one arm raised and curly hair flying, in black clothes against a pale wall">
+  </div>
+</section>
+
+<!-- WORK EXPERIENCE -->
+<style>
+.intro{margin-top:18px;font-size:19px}
+.quote{font:500 clamp(27px,3.3vw,42px)/1.18 var(--display);letter-spacing:-.018em;margin:22px 0 0;max-width:25em;text-wrap:pretty}
+.quote+p{font-size:19px;margin-top:20px}
+.places{margin:44px 0 0;padding:0;list-style:none;border-top:2px solid var(--blue)}
+.places a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr) minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:17px 12px;margin:0 -12px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.places a:hover{background:var(--tint)}
+.places b{font:500 25px/1.2 var(--display);color:var(--blue)}
+.places span:last-child{color:var(--soft);min-width:4.2em;text-align:right}
+.job{padding-top:88px}
+.job h2{font-size:clamp(30px,3.6vw,42px);letter-spacing:-.02em;color:var(--blue)}
+.role{margin-top:18px}
+.role div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 24px}
+.role h3{font:600 19px/1.4 var(--text)}
+.role span{color:var(--soft)}
+.role ul{margin:8px 0 0;padding-left:1.15em;max-width:68ch}
+.role li{padding:3px 0}
+.role li::marker{color:var(--blue)}
+.job h4{font:500 22px/1.2 var(--display);margin:34px 0 12px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px) 24px;gap:20px;align-items:center;padding:17px 12px;margin:0 -12px}
+summary::-webkit-details-marker{display:none}
+summary:hover,details[open]>summary{background:var(--tint)}
+summary h5{font:500 20px/1.25 var(--display);margin:0}
+.num{color:var(--soft);font-size:16px;line-height:1.35}
+.pm{width:16px;height:16px;position:relative;justify-self:end}
+.pm::before,.pm::after{content:"";position:absolute;background:var(--blue);inset:7px 0;transition:transform .2s}
+.pm::after{transform:rotate(90deg)}
+details[open] .pm::after{transform:rotate(0)}
+@supports (interpolate-size:allow-keywords){details{interpolate-size:allow-keywords}details::details-content{height:0;overflow:clip;transition:height .25s ease,content-visibility .25s allow-discrete}details[open]::details-content{height:auto}}
+.more{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 48px;padding:20px 0 32px}
+.more ul{margin:0;padding-left:1.15em}
+.more li{padding:3px 0;max-width:60ch}
+.more li::marker{color:var(--blue)}
+.bars{align-self:start;display:grid;gap:12px;font-size:15px}
+.bars i{display:block;height:24px;background:var(--pale);margin-top:3px;clear:both}
+.bars div:last-of-type i{background:var(--blue)}
+.bars b{float:right}
+.extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:88px;background:var(--blue);color:#fff;padding:36px clamp(20px,3vw,40px)}
+.extra h2{font-size:28px;grid-column:1/-1}
+.extra h3{font-size:19px;margin-bottom:6px}
+.extra p{margin:0}
+@media(max-width:700px){
+ .places a{grid-template-columns:minmax(0,1fr) auto}.places b{grid-column:1/-1}.places .t{grid-column:1/-1}
+ summary{grid-template-columns:minmax(0,1fr) 20px;gap:6px 14px}.num{grid-row:2}.pm{grid-row:1;grid-column:2}
+ .more,.extra{grid-template-columns:minmax(0,1fr)}.job{padding-top:64px}}
+</style>
+<section id="p-work" tabindex="-1" aria-label="Work Experience" hidden>
+  <div class="wrap">
+    <h1>Work Experience</h1>
+    <p class="quote">Product leader with 15 years at Airbnb, Wise, Handy and Bleach London, focused on balancing hyper-growth with removing user pain points.</p>
+    <p>Combines quantitative data (SQL, GA4) with qualitative user research to tell a story that drives teams to build world-class products.</p>
+    <ul class="places" id="places"></ul>
+    <div id="jobs"></div>
+    <div class="extra">
+      <h2>Skills and education</h2>
+      <div><h3>Product</h3><p>Roadmaps, discovery, user interviews and testing, KPIs, stakeholder management, board reporting</p></div>
+      <div><h3>Data and AI</h3><p>SQL, GA4, Google Tag Manager, AI agents and automation with Claude</p></div>
+      <div><h3>E-commerce</h3><p>Shopify, Amazon Seller Central in the UK and US, Walmart Marketplace, TikTok Shop</p></div>
+      <div><h3>Marketing</h3><p>Klaviyo email and CRM, Meta Ads, Amazon Ads, TikTok Shop ads, Google Ads</p></div>
+      <div><h3>Lewis &amp; Clark College</h3><p>BA, College of Arts and Sciences</p></div>
+      <div><h3>London Hair Academy</h3><p>NVQ Level 2 in Hairdressing</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CREATIVE PROJECTS: Wikipedia-style lists. Add a line by copying an <li>. -->
+<style>
+.wiki h2{font-size:29px;border-bottom:1px solid #a2a9b1;padding-bottom:6px;margin:44px 0 14px}
+.wiki ul{margin:0;padding-left:1.4em}
+.wiki li{padding:4px 0;font-size:18px}
+.wiki li::marker{color:var(--ink)}
+.wiki .ext{white-space:nowrap}
+.wiki .ext svg{width:.68em;height:.68em;margin-left:.25em}
+</style>
+<section id="p-creative" tabindex="-1" aria-label="Creative Projects" hidden>
+  <div class="wrap wiki">
+    <h1>Creative Projects</h1>
+    <p class="intro">Records, stories, and a website full of hand-drawn doors.</p>
+    <h2>Music</h2>
+    <ul>
+      <li>VIKING! – <i>Ghosts</i> (2011)</li>
+      <li>Prangin’ Mantis – <a data-ext href="https://open.spotify.com/album/0IgjbpK8ZJWvGx8vVvaONs"><i>s/t</i></a> (2022)</li>
+    </ul>
+    <h2>Writing</h2>
+    <ul>
+      <li>Pindeldyboz – <a data-ext href="https://theliteraryunderground.org/pindeldyboz/djgirls.html">“Girls, Girls, Girls”</a></li>
+      <li><a data-ext href="https://notdallasjones.github.io/"><i>Garden of Forking Paths</i></a></li>
+      <li><i>Shorts</i> (2019)</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<script>
+{
+/* ---------- WORK HISTORY: edit text here ----------
+   roles: [title, city, dates, [bullets]]
+   projects: t title, n result shown on the closed row, b bullets, bars [label, value, width %] */
+const JOBS=[
+{id:'bleach',co:'Bleach London',title:'Head of Digital Products',when:'Sep 2020 – Present',len:'6 years',
+ roles:[
+ ['Head of Digital Products','New York','Sep 2021 – Present',['Own the quarterly digital product roadmap and present performance and growth to the board.','Lead e-commerce growth across web, marketplaces and paid channels in the UK and US, growing DTC revenue 65% year on year.','Manage a team of four plus contractors across web design, development, analytics and CRM.']],
+ ['Product Manager','London','Sep 2020 – Sep 2021',['Led engineers, UX designers and e-commerce coordinators, set team KPIs and drove the feature roadmap.']]],
+ p:[
+ {t:'US market launch',n:'US DTC revenue up over 200% year on year',b:['Led the launch end to end across our own US store, Amazon, Walmart and TikTok Shop.','Set the performance marketing and campaign strategy for the new market.','Run the UK and US Amazon stores, both fulfilled by Amazon and shipped by us.'],bars:[['Year before','',33],['Year after','Over +200%',100]]},
+ {t:'E-commerce platform and digital salon',n:'Conversion rate up 30% year on year',b:['Launched the first version of Bleach London’s e-commerce platform.','Built a digital salon with an algorithmic hair quiz and video consultations.','Used analytics and customer insight to improve navigation and product pages.'],bars:[['Before','',77],['After','+30%',100]]},
+ {t:'Email and retention',n:'Email revenue up 45% in three months',b:['Overhauled the Klaviyo welcome flow and retention campaigns.','Lead email across product launches, promotions, newsletters and winback.'],bars:[['Before','',69],['Three months later','+45%',100]]},
+ {t:'Subscriptions',n:'Customer lifetime value up about 25%',b:['Launched the subscription program.','Improved ad content and targeting to bring the cost of a first purchase to a sustainable level.'],bars:[['Before','',80],['After','About +25%',100]]},
+ {t:'AI agents and automation',n:'More output with no added headcount',b:['Build AI agents and automations with Claude for reporting, data and routine operations.','Help a small team work at the pace of a much larger one.']},
+ {t:'Technology costs',n:'Cut 50% in one year',b:['Hold the budget for technology and tools.','Simplified cloud computing and consolidated software licenses.'],bars:[['Before','',100],['One year later','−50%',50]]}]},
+{id:'wise',co:'Wise',title:'Product Manager',when:'Mar 2016 – Aug 2020',len:'4 years',
+ roles:[['Product Manager','London','Mar 2016 – Aug 2020',['Led the support product team as it grew from 3 to 30 people across product, engineering and partner teams.','Managed up to six direct reports, including two managers.','Worked with department leaders on operations strategy as customer support grew from 400 to 1,000 agents.']]],
+ p:[
+ {t:'Self-service support',n:'Cost per contact down 50% in the first year',b:['Improved self-service tools so customers could solve more problems themselves.','Added contextual FAQs and automated replies, cutting the contact rate for new users 20% over three quarters.'],bars:[['Before','',100],['One year later','−50%',50]]},
+ {t:'Faster replies',n:'First reply from 18 hours to under 3',b:['Added chat for customers with an active transfer.','Improved self-help so fewer people needed to wait for an answer.'],bars:[['Before','18 hours',100],['After','Under 3 hours',16]]},
+ {t:'Customer feedback loop',n:'Product improvements across teams',b:['Built a feedback loop that put numbers on customer problems.','Used it to drive product improvements across other teams.']},
+ {t:'Pricing comparison tools',n:'Supported user growth',b:['Built pricing tools that outlined what Wise charged.','Let customers compare that price with competitors.']}]},
+{id:'handy',co:'Handy',title:'Product Manager',when:'Dec 2014 – Jan 2016',len:'1 year',
+ roles:[['Product Manager','New York','Dec 2014 – Jan 2016',['Led the customer web product team from roadmap through design and engineering.','Owned metrics for all customer-facing desktop features.']]],
+ p:[
+ {t:'Service provider ratings',n:'Rating quality up 23% within 60 days',b:['Designed and launched a system for customers to review service providers.','Worked out what to ask customers and how to show the feedback to providers.'],bars:[['Before','',81],['60 days later','+23%',100]]},
+ {t:'Subscription cancellation flow',n:'Higher retention, less manual work',b:['Built and launched the cancellation flow.','Reduced manual operations and sales outreach.']},
+ {t:'Referrals and A/B testing',n:'A framework for growth experiments',b:['Built a framework for running A/B experiments.','Improved the referral program and monitored conversion through the booking funnel.']}]},
+{id:'airbnb',co:'Airbnb',title:'Product Specialist',when:'Jul 2011 – Nov 2014',len:'3 years',
+ roles:[['Product Specialist','San Francisco','Jul 2011 – Nov 2014',['Early employee who held several roles as the company grew from 70 to 3,000 people.']]],
+ p:[
+ {t:'Voice of the customer',n:'Customer evidence inside the product team',b:['Embedded in a product development team, bringing it support data, user interviews and user testing.','Helped prioritize the roadmap and worked directly with developers on solutions.']},
+ {t:'Tools for support agents',n:'Internal tools to raise productivity',b:['Found the pain points in how agents worked.','Worked with product managers and designers on solutions, and with IT and Security on company policy.']}]}
+];
+const $=i=>document.getElementById(i);
+
+const li=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
+$('places').innerHTML=JOBS.map(j=>`<li><a href="#work-${j.id}"><b>${j.co}</b><span class="t">${j.title}</span><span>${j.when}</span><span>${j.len}</span></a></li>`).join('');
+$('jobs').innerHTML=JOBS.map(j=>`<article class="job" id="job-${j.id}"><h2>${j.co}</h2>${j.roles.map(r=>`<div class="role"><div><h3>${r[0]}, ${r[1]}</h3><span>${r[2]}</span></div>${li(r[3])}</div>`).join('')}<h4>Projects</h4><div>${j.p.map(p=>
+`<details><summary><h5>${p.t}</h5><span class="num">${p.n}</span><span class="pm"></span></summary><div class="more">${li(p.b)}${p.bars?`<div class="bars">${p.bars.map(b=>`<div><b>${b[1]}</b>${b[0]}<i style="width:${b[2]}%"></i></div>`).join('')}</div>`:''}</div></details>`).join('')}</div></article>`).join('');
+
+for(const a of document.querySelectorAll('[data-ext]')){a.classList.add('ext');a.insertAdjacentHTML('beforeend','<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 2H1.5v8.5H10V7M7 1h4v4M11 1 5.5 6.5"/></svg>')}
+
+/* pages */
+const NAMES={about:'About me',work:'Work Experience',creative:'Creative Projects'};
+let first=true;
+const show=()=>{
+  const [h,sub]=location.hash.slice(1).split('-'),k=NAMES[h]?h:'about';
+  for(const n in NAMES)$('p-'+n).hidden=n!==k;
+  for(const a of document.querySelectorAll('.side nav a'))a.getAttribute('href')==='#'+k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  document.title=k==='about'?'Dallas Jones':NAMES[k]+' | Dallas Jones';
+  const j=sub&&$('job-'+sub);
+  if(!first)$('p-'+k).focus({preventScroll:true});
+  scrollTo(0,j?j.getBoundingClientRect().top+scrollY-(innerWidth>860?0:60):0);
+  first=false;
+};
+addEventListener('hashchange',show);show();
+
+}
+</script>
+</body>
+</html>
