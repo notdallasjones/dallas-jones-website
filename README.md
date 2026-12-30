@@ -9,10 +9,8 @@ To see it, download both files into one folder and open `index.html`.
 
 ## Saved versions
 
-| Name | Design |
-|---|---|
-| `design-c` | White page, thin black lines, small color photo (current) |
-| `design-d` | Gray page, large type, black and white photo |
-| `blue` | Original blue design |
+- **Design C** (current): white page, thin black lines, small color photo
+- [Design D](https://github.com/notdallasjones/dallas-jones-website/tree/04fcdff): gray page, large type, black and white photo
+- [Blue](https://github.com/notdallasjones/dallas-jones-website/tree/ae10b42): the original blue design
 
-To look at an older one on GitHub, open the branch menu above the file list, choose Tags, and pick a name.
+The links open the site's files as they were in that version.
