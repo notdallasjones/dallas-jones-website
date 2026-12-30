@@ -1,5 +1,7 @@
 # Dallas Jones website
 
+**This site has moved.** The live version is now in [notdallasjones.github.io](https://github.com/notdallasjones/notdallasjones.github.io); make changes there. This repo only forwards the old address.
+
 Personal website with three pages: Work Experience, Creative Projects and About me.
 
 - `index.html` is the whole site: words, design and menu.
